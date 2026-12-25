@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">CDRSbase interface overview</title>
+<desc id="desc">Illustrative view of the CDRSbase local video archive catalogue with search filters and a sortable records table.</desc>
+<rect width="1200" height="700" rx="18" fill="#eef2f6"/>
+<rect x="22" y="22" width="1156" height="656" rx="12" fill="#f7f9fb" stroke="#cbd5df"/>
+<rect x="22" y="22" width="1156" height="52" rx="12" fill="#e7edf3"/>
+<circle cx="48" cy="48" r="6" fill="#9aaab8"/><circle cx="70" cy="48" r="6" fill="#9aaab8"/><circle cx="92" cy="48" r="6" fill="#9aaab8"/>
+<text x="600" y="54" text-anchor="middle" fill="#42586a" font-family="Segoe UI,Arial" font-size="17">CDRS — Каталог видеозаписей</text>
+<text x="54" y="124" fill="#173f56" font-family="Segoe UI,Arial" font-size="34" font-weight="700">CDRS</text>
+<text x="54" y="151" fill="#657786" font-family="Segoe UI,Arial" font-size="14">Локальный каталог видеозаписей · ручной учёт без сканирования · версия 1.0.0</text>
+<rect x="760" y="100" width="144" height="40" rx="7" fill="#1c6688"/><text x="832" y="126" text-anchor="middle" fill="#fff" font-family="Segoe UI,Arial" font-size="14" font-weight="600">Новая запись</text>
+<rect x="915" y="100" width="90" height="40" rx="7" fill="#fff" stroke="#c3cfd9"/><text x="960" y="126" text-anchor="middle" fill="#30495c" font-family="Segoe UI,Arial" font-size="14">Изменить</text>
+<rect x="1016" y="100" width="85" height="40" rx="7" fill="#fff" stroke="#c3cfd9"/><text x="1058" y="126" text-anchor="middle" fill="#30495c" font-family="Segoe UI,Arial" font-size="14">Удалить</text>
+<rect x="1112" y="100" width="42" height="40" rx="7" fill="#fff" stroke="#c3cfd9"/><text x="1133" y="127" text-anchor="middle" fill="#30495c" font-family="Segoe UI,Arial" font-size="20">⚙</text>
+<rect x="48" y="174" width="1104" height="136" rx="9" fill="#fff" stroke="#d4dde5"/>
+<text x="68" y="202" fill="#344e60" font-family="Segoe UI,Arial" font-size="16" font-weight="600">Поиск и фильтры</text>
+<g fill="#687887" font-family="Segoe UI,Arial" font-size="13">
+<text x="68" y="231">Дата</text><text x="330" y="231">Место / адрес / хранение</text><text x="600" y="231">Персоналия</text><text x="830" y="231">Название</text>
+</g>
+<g fill="#fff" stroke="#c6d1db">
+<rect x="68" y="241" width="230" height="36" rx="5"/><rect x="330" y="241" width="245" height="36" rx="5"/><rect x="600" y="241" width="210" height="36" rx="5"/><rect x="830" y="241" width="190" height="36" rx="5"/>
+</g>
+<text x="1045" y="265" fill="#1c6688" font-family="Segoe UI,Arial" font-size="14" font-weight="600">Найти</text>
+<text x="1092" y="265" fill="#687887" font-family="Segoe UI,Arial" font-size="13">Сбросить</text>
+<text x="68" y="297" fill="#7b8995" font-family="Segoe UI,Arial" font-size="12">Фильтры объединяются. Поддерживаются маски * и ?.</text>
+<rect x="48" y="328" width="1104" height="300" rx="8" fill="#fff" stroke="#d4dde5"/>
+<rect x="48" y="328" width="1104" height="42" rx="8" fill="#e7edf3"/>
+<g fill="#29485d" font-family="Segoe UI,Arial" font-size="13" font-weight="600">
+<text x="66" y="354">Дата ↓</text><text x="170" y="354">Название</text><text x="326" y="354">Адрес / место</text><text x="500" y="354">Что именно</text><text x="623" y="354">Кто на видео</text><text x="765" y="354">Длительность</text><text x="874" y="354">Разрешение</text><text x="1000" y="354">Качество</text>
+</g>
+<g stroke="#e1e7ec"><path d="M48 370H1152M48 418H1152M48 466H1152M48 514H1152M48 562H1152M48 610H1152"/></g>
+<g fill="#2d4050" font-family="Segoe UI,Arial" font-size="13">
+<text x="66" y="400">12.08.2026</text><text x="170" y="400">Пожар на складе</text><text x="326" y="400">Брест, ул. Ленина</text><text x="500" y="400">Пожар</text><text x="623" y="400">Иванов</text><text x="765" y="400">00:04:35</text><text x="874" y="400">VHS</text><text x="1000" y="400">Хорошее</text>
+<text x="66" y="448">10.08.2026</text><text x="170" y="448">Перекрёсток</text><text x="326" y="448">Брест, ул. Московская</text><text x="500" y="448">ДТП</text><text x="623" y="448">Иванов, Петрова</text><text x="765" y="448">01:15:00</text><text x="874" y="448">4K UHD</text><text x="1000" y="448">Отличное</text>
+<text x="66" y="496">09.08.2026</text><text x="170" y="496">Подтопление</text><text x="326" y="496">Петербург, набережная</text><text x="500" y="496">Вода</text><text x="623" y="496">Сидоров</text><text x="765" y="496">00:18:12</text><text x="874" y="496">MiniDV</text><text x="1000" y="496">Среднее</text>
+</g>
+<rect x="68" y="582" width="1064" height="28" rx="4" fill="#f4f7f9"/>
+<text x="84" y="601" fill="#71818e" font-family="Segoe UI,Arial" font-size="12">Демонстрационные строки интерфейса — не реальные архивные данные.</text>
+<text x="54" y="656" fill="#71818e" font-family="Segoe UI,Arial" font-size="13">Иллюстрация интерфейса CDRSbase · автономный каталог на SQLite</text>
+</svg>
