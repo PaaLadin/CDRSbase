@@ -1,0 +1,22 @@
+# Local catalogue data — never commit archive records or personal data
+База/
+**/catalog.db
+**/catalog.db-shm
+**/catalog.db-wal
+**/Резервные копии/
+**/Логи/
+
+# Local Python runtimes and build artefacts
+Runtime/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.log
